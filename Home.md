@@ -19,8 +19,8 @@ List multimeters and other equipment used for testing and creating results.
 # Test Procedures
 How did you test the system to get your results
 # Test Results
-
-![Table 1.1](https://github.com/jtni225/BAE302-Sp19-Lab3/blob/master/Screen%20Shot%202019-01-31%20at%209.03.51%20PM.png)
+The first table displays both the PartSim simulated voltages as well as measured voltages across each resistor in the first circuit
+!["Table 1"](https://github.com/jtni225/BAE302-Sp19-Lab3/blob/master/Screen%20Shot%202019-01-31%20at%209.03.51%20PM.png)
 ![](https://github.com/jtni225/BAE302-Sp19-Lab3/blob/master/Screen%20Shot%202019-01-31%20at%209.04.57%20PM.png)
 ![](https://github.com/jtni225/BAE302-Sp19-Lab3/blob/master/Screen%20Shot%202019-01-31%20at%209.05.11%20PM.png)
 ![](https://github.com/jtni225/BAE302-Sp19-Lab3/blob/master/Screen%20Shot%202019-01-31%20at%209.05.21%20PM.png)
