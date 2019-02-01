@@ -1,4 +1,4 @@
-# Lab 1 - Well-Equipped
+# Lab 3 - Circuit Simulation
 
 # By: Amelia Bolin, James Nichols, and Thomas Ruggles
 # Summary
