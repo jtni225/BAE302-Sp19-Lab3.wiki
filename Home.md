@@ -31,7 +31,12 @@ The third table, Part 2.1, displays both the PartSim simulated current as well a
 The fourth table, Part 2.2, displays both the PartSim simulated voltage as well as measured voltage across each resistor in the second circuit
 ![](https://github.com/jtni225/BAE302-Sp19-Lab3/blob/master/Screen%20Shot%202019-01-31%20at%209.05.21%20PM.png)
 
-The final table, Part 3, 
+The final table, Part 3, displays:
+1. the resistance (R?) needed to be placed in series with the sensor to yield a maximum voltage output of 5V across the sensor
+2. the sensor resistance (R1) when the sensor reads 3.63V across the sensor
+3. the sensor resistance (R2) when the sensor reads 0.354V across the sensor
+4. the sensor resistance (R3) when the sensor reads 1.09V across the sensor
+5. The maximum current (Imax) for the third circuit
 ![](https://github.com/jtni225/BAE302-Sp19-Lab3/blob/master/Screen%20Shot%202019-01-31%20at%209.05.31%20PM.png)
 # Discussion
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
