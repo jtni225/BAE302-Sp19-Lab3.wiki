@@ -19,10 +19,10 @@ List multimeters and other equipment used for testing and creating results.
 # Test Procedures
 How did you test the system to get your results
 # Test Results
+![]()
+![]()
+![]()
+![](https://github.com/jtni225/BAE302-Sp19-Lab3/blob/master/Screen%20Shot%202019-01-31%20at%209.05.21%20PM.png)
 ![](https://github.com/jtni225/BAE302-Sp19-Lab3/blob/master/Screen%20Shot%202019-01-31%20at%209.05.31%20PM.png)
-![]()
-![]()
-![]()
-![]()
 # Discussion
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
