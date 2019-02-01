@@ -1,6 +1,6 @@
 # Lab 1 - Well-Equipped
 
-# By: Joe Dvorak
+# By: Amelia Bolin, James Nichols, and Thomas Ruggles
 # Summary
 Lab goal; summary of work performed; summary of outcome
 Lab 1 will be somewhat different since this is an introduction to the equipment.
