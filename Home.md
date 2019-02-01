@@ -29,7 +29,7 @@ The second table, Part 1.2, displays both the PartSim simulated current as well 
 
 The third table, Part 2.1, displays both the PartSim simulated current as well as measured current through each branch in the second circuit
 
-![](https://github.com/jtni225/BAE302-Sp19-Lab3/blob/master/Screen%20Shot%202019-01-31%20at%209.05.11%20PM.png)
+![](https://github.com/jtni225/BAE302-Sp19-Lab3/blob/master/Screen%20Shot%202019-01-31%20at%209.46.13%20PM.png)
 
 The fourth table, Part 2.2, displays both the PartSim simulated voltage as well as measured voltage across each resistor in the second circuit
 
