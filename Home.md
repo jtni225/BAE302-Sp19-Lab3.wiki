@@ -21,11 +21,17 @@ How did you test the system to get your results
 # Test Results
 The first table, Part 1.1, displays both the PartSim simulated voltages as well as measured voltages across each resistor in the first circuit
 ![](https://github.com/jtni225/BAE302-Sp19-Lab3/blob/master/Screen%20Shot%202019-01-31%20at%209.03.51%20PM.png)
+
 The second table, Part 1.2, displays both the PartSim simulated current as well as measured current through the first circuit
 ![](https://github.com/jtni225/BAE302-Sp19-Lab3/blob/master/Screen%20Shot%202019-01-31%20at%209.04.57%20PM.png)
-The third table, Part 2.1, displays 
+
+The third table, Part 2.1, displays both the PartSim simulated current as well as measured current through each branch in the second circuit
 ![](https://github.com/jtni225/BAE302-Sp19-Lab3/blob/master/Screen%20Shot%202019-01-31%20at%209.05.11%20PM.png)
+
+The fourth table, Part 2.2, displays both the PartSim simulated voltage as well as measured voltage across each resistor in the second circuit
 ![](https://github.com/jtni225/BAE302-Sp19-Lab3/blob/master/Screen%20Shot%202019-01-31%20at%209.05.21%20PM.png)
+
+The final table, Part 3, 
 ![](https://github.com/jtni225/BAE302-Sp19-Lab3/blob/master/Screen%20Shot%202019-01-31%20at%209.05.31%20PM.png)
 # Discussion
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
