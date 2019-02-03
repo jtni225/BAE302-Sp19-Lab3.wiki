@@ -38,10 +38,13 @@ The fourth table, Part 2.2, displays both the PartSim simulated voltage as well 
 The final table, Part 3, displays:
 1. the resistance (R?) needed to be placed in series with the sensor to yield a maximum voltage output of 5V across the sensor
 2. the sensor resistance (R1) when the sensor reads 3.63V across the sensor
-3. the sensor resistance (R2) when the sensor reads 0.354V across the sensor
+3. the sensor resistance (R2) when the sensor reads 0.354V across the nsor
 4. the sensor resistance (R3) when the sensor reads 1.09V across the sensor
 5. The maximum current (Imax) for the third circuit
 
 ![](https://github.com/jtni225/BAE302-Sp19-Lab3/blob/master/Screen%20Shot%202019-01-31%20at%209.05.31%20PM.png)
 # Discussion
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
+
+The measured values obtained for the actual circuits were very close to those obtained through simulation in PartSim. Therefore, verifying the circuits were constructed correctly and proper measurements were obtained. The slight differences are possibly from human error or resistance values being slightly different due to the tolerance range.
+
+The voltage across the branch containing R2 and R3 is the same as the voltage across R4. In addition the voltage across R6 is the same as the voltage across the branch containing R7 and R8. This is due to the fact that these sets of branches are in parallel with one another. This means they share the same nodes and therefore have the same differences in voltage. The differences in voltage come from the resistor being placed in series with those branches. This resistor being placed in series creates a voltage difference across the resistor. This is why the two sets of branches in parallel have different voltages, because R5 is in series with them. This is also causing a difference of voltage from the power supply as R1 is placed in series with the voltage supply, before the other components.
