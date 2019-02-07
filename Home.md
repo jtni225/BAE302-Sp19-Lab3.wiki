@@ -5,13 +5,17 @@
 Lab goal; summary of work performed; summary of outcome
 Lab 1 will be somewhat different since this is an introduction to the equipment.
 # Materials
-List materials used in the lab (not the testing equipment, but that used to build the lab project)
+-The following resistors:
+-Breadboard
+-Computer with internet access
 # Assembly Procedures
 Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
 You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
-1. This is step 1.
-2. This is step 2.
-3. This is step 3.
+1. The following circuit was built on the breadboard and in partsim online circuit simulator.
+[pic]
+2. Current and voltage across each resistor were measured on both the breadboard and the simulated circuit.
+3. The next circuit was built on the breadboard and the simulator. 
+4. Current through each branch was measured using the simulation software.
 I am now including an image as an example: 
 ![](https://github.com/joedvorak/BAE305-Sp19-Lab1/blob/master/Repository%20Creation.png)
 # Test Equipment
