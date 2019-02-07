@@ -15,7 +15,8 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 [pic]
 2. Current and voltage across each resistor were measured on both the breadboard and the simulated circuit.
 3. The next circuit was built on the breadboard and the simulator. 
-4. Current through each branch was measured using the simulation software.
+4. Current through each branch was measured on the breadboard and simulated circuit.
+5. The voltage drop across each resistor was measured for both circuits.
 I am now including an image as an example: 
 ![](https://github.com/joedvorak/BAE305-Sp19-Lab1/blob/master/Repository%20Creation.png)
 # Test Equipment
