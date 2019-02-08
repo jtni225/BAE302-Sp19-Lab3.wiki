@@ -12,7 +12,8 @@ In this lab, different circuits were simulated using a software called PartSim i
 ![](https://github.com/jtni225/BAE302-Sp19-Lab3/blob/master/BAE%20305%20Lab%203%20Circuit%201.JPEG)
 2. Current was measured on both the breadboard and the simulated circuit  
 3. Voltage across each resistor were measured on both the breadboard and the simulated circuit  
-4. The next circuit was built on the breadboard and the simulator
+4. The next circuit was built on the breadboard and the simulator  
+![](https://github.com/jtni225/BAE302-Sp19-Lab3/blob/master/%3Bab%203%20schem%202%20final.png) 
 ![](https://github.com/jtni225/BAE302-Sp19-Lab3/blob/master/BAE%20305%20Lab%203%20Circuit%202.JPEG)
 5. Current through each branch was measured on the breadboard and simulated circuit
 6. The voltage drop across each resistor was measured for both circuits
