@@ -10,7 +10,7 @@ Lab 1 will be somewhat different since this is an introduction to the equipment.
 -Computer with internet access  
 # Assembly Procedures
 1. The following circuit was built on the breadboard and in partsim online circuit simulator.
-![](https://github.com/jtni225/BAE302-Sp19-Lab3/blob/master/BAE%20305%20Lab%203%20Circuit%201.JPEG
+![](https://github.com/jtni225/BAE302-Sp19-Lab3/blob/master/BAE%20305%20Lab%203%20Circuit%201.JPEG)
 2. Current was measured on both the breadboard and the simulated circuit  
 3. Voltage across each resistor were measured on both the breadboard and the simulated circuit  
 4. The next circuit was built on the breadboard and the simulator
