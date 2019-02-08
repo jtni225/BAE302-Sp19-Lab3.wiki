@@ -5,25 +5,22 @@
 Lab goal; summary of work performed; summary of outcome
 Lab 1 will be somewhat different since this is an introduction to the equipment.
 # Materials
--The following resistors:  
--Breadboard  
+-The following resistors (Ohms): 220, 1K, 2.2K, 3.3K, 4.7K, 5.1K, 6.8K, 10K, 470K   
+-Breadboard 
 -Computer with internet access  
 # Assembly Procedures
-Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
-You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
 1. The following circuit was built on the breadboard and in partsim online circuit simulator.
 ![](https://github.com/jtni225/BAE302-Sp19-Lab3/blob/master/BAE%20305%20Lab%203%20Circuit%201.JPEG
-2. Current and voltage across each resistor were measured on both the breadboard and the simulated circuit
-3. The next circuit was built on the breadboard and the simulator
+2. Current was measured on both the breadboard and the simulated circuit  
+3. Voltage across each resistor were measured on both the breadboard and the simulated circuit  
+4. The next circuit was built on the breadboard and the simulator
 ![](https://github.com/jtni225/BAE302-Sp19-Lab3/blob/master/BAE%20305%20Lab%203%20Circuit%202.JPEG)
-4. Current through each branch was measured on the breadboard and simulated circuit
-5. The voltage drop across each resistor was measured for both circuits
-I am now including an image as an example: 
-![](https://github.com/joedvorak/BAE305-Sp19-Lab1/blob/master/Repository%20Creation.png)
+5. Current through each branch was measured on the breadboard and simulated circuit
+6. The voltage drop across each resistor was measured for both circuits
 # Test Equipment
 List multimeters and other equipment used for testing and creating results.
 # Test Procedures
-How did you test the system to get your results
+On the circuit, we used the multimeter for all measurements. Voltage drops were measured by placing the multimeter in parallel with the component in question. Current was measured by placing the multimeter in series in the loop in question. On the partsim simulator, measurements were taken using the probe tab. Probes were created to measure current or voltage at various places in the circuit. When the simulation was run, we obtained the expected values from the output report. 
 # Test Results
 The first table, Part 1.1, displays both the PartSim simulated voltages as well as measured voltages across each resistor in the first circuit
 
@@ -44,7 +41,7 @@ The fourth table, Part 2.2, displays both the PartSim simulated voltage as well 
 The final table, Part 3, displays:
 1. the resistance (R?) needed to be placed in series with the sensor to yield a maximum voltage output of 5V across the sensor
 2. the sensor resistance (R1) when the sensor reads 3.63V across the sensor
-3. the sensor resistance (R2) when the sensor reads 0.354V across the nsor
+3. the sensor resistance (R2) when the sensor reads 0.354V across the sensor
 4. the sensor resistance (R3) when the sensor reads 1.09V across the sensor
 5. The maximum current (Imax) for the third circuit
 
