@@ -12,9 +12,10 @@ Lab 1 will be somewhat different since this is an introduction to the equipment.
 Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
 You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
 1. The following circuit was built on the breadboard and in partsim online circuit simulator.
-![](https://github.com/jtni225/BAE302-Sp19-Lab3/blob/master/BAE%20305%20Lab%203%20Circuit%202.JPEG)
+![](https://github.com/jtni225/BAE302-Sp19-Lab3/blob/master/BAE%20305%20Lab%203%20Circuit%201.JPEG
 2. Current and voltage across each resistor were measured on both the breadboard and the simulated circuit
 3. The next circuit was built on the breadboard and the simulator
+![](https://github.com/jtni225/BAE302-Sp19-Lab3/blob/master/BAE%20305%20Lab%203%20Circuit%202.JPEG)
 4. Current through each branch was measured on the breadboard and simulated circuit
 5. The voltage drop across each resistor was measured for both circuits
 I am now including an image as an example: 
