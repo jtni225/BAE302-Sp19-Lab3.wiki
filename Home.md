@@ -50,12 +50,17 @@ The final table, Part 3, displays:
 
 The measured values obtained for the actual circuits were very close to those obtained through simulation in PartSim. Therefore, verifying the circuits were constructed correctly and proper measurements were obtained. The slight differences are possibly from human error or resistance values being slightly different due to the tolerance range.
 
-It was also verified that the voltage entering each node was equal to the current exiting each node for the second circuit.
+It was also verified that the voltage entering each node was equal to the current exiting each node for both the simulated and measured values of the second circuit.
 * Node 1:
 
 I1 = I2 + I4 + I5
 
-= 0.944mA + 0.662mA + 1.026mA
+2.633mA = 0.944mA + 0.662mA + 1.026mA
+*Node 2:
+
+I5 = I6 + I7
+
+1.026mA = 
 
 
 The voltage across the branch containing R2 and R3 is the same as the voltage across R4. In addition the voltage across R6 is the same as the voltage across the branch containing R7 and R8. This is due to the fact that these sets of branches are in parallel with one another. This means they share the same nodes and therefore have the same differences in voltage. The differences in voltage across different branches come from a resistor being placed in series with those branches. This resistor being placed in series creates a voltage difference across the resistor. This is why the two sets of branches in parallel have different voltages, because R5 is in series with them. This is also causing a difference of voltage from the power supply as R1 is placed in series with the voltage supply, before the other components.
