@@ -5,7 +5,7 @@
 In this lab, different circuits were simulated using a software called PartSim in order to validate key circuit laws (KVL, KCL, Thevenin). This was done by constructing a circuit on a breadboard and then creating the same circuit within PartSim. Different voltages across different parts of the circuit were measured using multimeters on the physical circuit and using PartSim. These values were then compared to validate the various circuit laws.  
 # Materials
 -The following resistors (Ohms): 220, 1K, 2.2K, 3.3K, 4.7K, 5.1K, 6.8K, 10K, 470K   
--Breadboard 
+-Breadboard  
 -Computer with internet access  
 # Assembly Procedures
 1. The following circuit was built on the breadboard and in partsim online circuit simulator.
