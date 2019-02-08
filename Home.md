@@ -2,8 +2,7 @@
 
 # By: Amelia Bolin, James Nichols, and Thomas Ruggles
 # Summary
-Lab goal; summary of work performed; summary of outcome
-Lab 1 will be somewhat different since this is an introduction to the equipment.
+In this lab, different circuits were simulated using a software called TinkerCAD in order to validate key circuit laws (KVL, KCL, Thevenin). This was done by constructing a circuit on a breadboard and then creating the same circuit within TinkerCAD. Different voltages across different parts of the circuit were measured using multimeters on the physical circuit and using PartSim. These values were then compared to validate the various circuit laws.  
 # Materials
 -The following resistors (Ohms): 220, 1K, 2.2K, 3.3K, 4.7K, 5.1K, 6.8K, 10K, 470K   
 -Breadboard 
