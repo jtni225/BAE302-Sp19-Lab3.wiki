@@ -55,12 +55,15 @@ It was also verified that the voltage entering each node was equal to the curren
 
 I1 = I2 + I4 + I5
 
-2.633mA = 0.944mA + 0.662mA + 1.026mA
+Simulated: 2.633mA = 0.944mA + 0.662mA + 1.026mA
+
+Measured: 2.58mA = 0.84mA + 0.606mA + 1mA
 * Node 2:
 
 I5 = I6 + I7
 
-1.026mA = 1.015mA + 0.009299mA
+Simulated: 1.026mA = 1.015mA + 0.009299mA
 
+Measured: 1ma = .0091mA + 1mA
 
 The voltage across the branch containing R2 and R3 is the same as the voltage across R4. In addition the voltage across R6 is the same as the voltage across the branch containing R7 and R8. This is due to the fact that these sets of branches are in parallel with one another. This means they share the same nodes and therefore have the same differences in voltage. The differences in voltage across different branches come from a resistor being placed in series with those branches. This resistor being placed in series creates a voltage difference across the resistor. This is why the two sets of branches in parallel have different voltages, because R5 is in series with them. This is also causing a difference of voltage from the power supply as R1 is placed in series with the voltage supply, before the other components.
