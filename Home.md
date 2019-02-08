@@ -2,7 +2,7 @@
 
 # By: Amelia Bolin, James Nichols, and Thomas Ruggles
 # Summary
-In this lab, different circuits were simulated using a software called TinkerCAD in order to validate key circuit laws (KVL, KCL, Thevenin). This was done by constructing a circuit on a breadboard and then creating the same circuit within TinkerCAD. Different voltages across different parts of the circuit were measured using multimeters on the physical circuit and using PartSim. These values were then compared to validate the various circuit laws.  
+In this lab, different circuits were simulated using a software called PartSim in order to validate key circuit laws (KVL, KCL, Thevenin). This was done by constructing a circuit on a breadboard and then creating the same circuit within PartSim. Different voltages across different parts of the circuit were measured using multimeters on the physical circuit and using PartSim. These values were then compared to validate the various circuit laws.  
 # Materials
 -The following resistors (Ohms): 220, 1K, 2.2K, 3.3K, 4.7K, 5.1K, 6.8K, 10K, 470K   
 -Breadboard 
@@ -17,7 +17,8 @@ In this lab, different circuits were simulated using a software called TinkerCAD
 5. Current through each branch was measured on the breadboard and simulated circuit
 6. The voltage drop across each resistor was measured for both circuits
 # Test Equipment
-List multimeters and other equipment used for testing and creating results.
+* DMM Multimeter
+* PartSim
 # Test Procedures
 On the circuit, we used the multimeter for all measurements. Voltage drops were measured by placing the multimeter in parallel with the component in question. Current was measured by placing the multimeter in series in the loop in question. On the partsim simulator, measurements were taken using the probe tab. Probes were created to measure current or voltage at various places in the circuit. When the simulation was run, we obtained the expected values from the output report. 
 # Test Results
